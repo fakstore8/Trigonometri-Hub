@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trigonometri</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fadeInUp { from { opacity:0; transform:translateY(20px);} to { opacity:1; transform:translateY(0);} }
+        .animate-fadeInUp { animation: fadeInUp 0.8s ease forwards; }
+        @keyframes pulse-custom { 0%,100%{opacity:.3} 50%{opacity:.6} }
+        .animate-pulse-custom{ animation:pulse-custom 3s infinite; }
+        .card-hover:hover{ transform:translateY(-6px); box-shadow:0 20px 40px rgba(0,0,0,0.15);}    
+        .glow-hover:hover{ box-shadow:0 0 25px rgba(99,102,241,0.3);}    
+    </style>
+</head>
+<body class="bg-gradient-to-br from-indigo-100 to-purple-100 min-h-screen p-6">
+
+    <h1 class="text-4xl font-bold text-gray-800 text-center mb-10">Hub Trigonometri</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+        <!-- Card 1 -->
+        <a href="a.html" class="block">
+            <div class="card-hover bg-white/90 backdrop-blur-sm rounded-3xl p-8 border-2 border-indigo-200 shadow-2xl animate-fadeInUp delay-100 relative glow-hover cursor-pointer">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-indigo-200 to-purple-200 rounded-full -mr-20 -mt-20 opacity-30 animate-pulse-custom"></div>
+                <div class="relative z-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Sistem K Otomatis</h3>
+                    <p class="text-gray-600 text-center mb-4">Menghitung sin, cos, tan dengan sistem kelipatan 90°</p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 2 -->
+        <a href="b.html" class="block">
+            <div class="card-hover bg-white/90 backdrop-blur-sm rounded-3xl p-8 border-2 border-green-200 shadow-2xl animate-fadeInUp delay-200 relative glow-hover cursor-pointer">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-green-200 to-emerald-200 rounded-full -mr-20 -mt-20 opacity-30 animate-pulse-custom"></div>
+                <div class="relative z-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Kalkulator Dasar</h3>
+                    <p class="text-gray-600 text-center mb-4">Perhitungan sederhana untuk derajat dan radian</p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 3 -->
+        <a href="c.html" class="block">
+            <div class="card-hover bg-white/90 backdrop-blur-sm rounded-3xl p-8 border-2 border-orange-200 shadow-2xl animate-fadeInUp delay-300 relative glow-hover cursor-pointer">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-orange-200 to-red-200 rounded-full -mr-20 -mt-20 opacity-30 animate-pulse-custom"></div>
+                <div class="relative z-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Invers Trigonometri</h3>
+                    <p class="text-gray-600 text-center mb-4">Mencari sudut dari nilai sin, cos, tan</p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 4 -->
+        <a href="d.html" class="block">
+            <div class="card-hover bg-white/90 backdrop-blur-sm rounded-3xl p-8 border-2 border-blue-200 shadow-2xl animate-fadeInUp delay-400 relative glow-hover cursor-pointer">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-blue-200 to-cyan-200 rounded-full -mr-20 -mt-20 opacity-30 animate-pulse-custom"></div>
+                <div class="relative z-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Segitiga Siku-Siku</h3>
+                    <p class="text-gray-600 text-center mb-4">Hitung sisi dan sudut dengan Pythagoras</p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 5 -->
+        <a href="e.html" class="block">
+            <div class="card-hover bg-white/90 backdrop-blur-sm rounded-3xl p-8 border-2 border-purple-200 shadow-2xl animate-fadeInUp delay-500 relative glow-hover cursor-pointer">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-purple-200 to-pink-200 rounded-full -mr-20 -mt-20 opacity-30 animate-pulse-custom"></div>
+                <div class="relative z-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Konversi Satuan</h3>
+                    <p class="text-gray-600 text-center mb-4">Derajat, radian, dan gradian converter</p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 6 -->
+        <a href="f.html" class="block">
+            <div class="card-hover bg-white/90 backdrop-blur-sm rounded-3xl p-8 border-2 border-teal-200 shadow-2xl animate-fadeInUp delay-600 relative glow-hover cursor-pointer">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-teal-200 to-green-200 rounded-full -mr-20 -mt-20 opacity-30 animate-pulse-custom"></div>
+                <div class="relative z-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Identitas Trigonometri</h3>
+                    <p class="text-gray-600 text-center mb-4">Referensi lengkap rumus dan identitas</p>
+                </div>
+            </div>
+        </a>
+
+    </div>
+
+</body>
+</html>
